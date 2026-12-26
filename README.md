@@ -107,10 +107,12 @@ A zero or invalid SpO₂ result is treated as an invalid / no-finger reading in 
 - Check the LCD wiring and pin mapping against `lcd_driver.c`.
 - Do not rely on this prototype for medical decisions.
 
-## Repository contents
 
-Add your Keil project file and any required startup / linker files if you want others to build the firmware directly. Do not commit personal files, IDE temporary files, or generated build artifacts.
 
 ## Authors
 
-Add your team members' names and project/course details here.
+This is a group project developed by
+1.Boppana Deepika
+2.Velligandala Triveni
+3.Mabbu Vedhavyas
+4.K.Guru Govardhan
