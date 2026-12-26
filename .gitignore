@@ -1,0 +1,37 @@
+# Keil / µVision generated files
+Listings/
+Objects/
+*.obj
+*.o
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.dep
+*.htm
+*. bak
+
+# IDE and editor files
+.vscode/
+.idea/
+*.uvguix.*
+*.uvgui.*
+*.uvopt
+*.uvoptx
+*.uvgu
+*.uvguix
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
