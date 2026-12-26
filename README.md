@@ -111,8 +111,8 @@ A zero or invalid SpO₂ result is treated as an invalid / no-finger reading in 
 
 ## Authors
 
-This is a group project developed by
-1.Boppana Deepika
-2.Velligandala Triveni
-3.Mabbu Vedhavyas
-4.K.Guru Govardhan
+- This is a group project developed by
+- 1.Boppana Deepika
+- 2.Velligandala Triveni
+- 3.Mabbu Vedhavyas
+- 4.K.Guru Govardhan
