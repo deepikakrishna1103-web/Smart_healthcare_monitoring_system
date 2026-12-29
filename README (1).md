@@ -39,7 +39,7 @@ An LPC2129-based health monitoring project that reads body temperature and estim
 | UART RX | P0.1 |
 | LED | P0.17 (active-low) |
 | Buzzer control | P0.18 |
-| LCD | P1.17–P1.23 (4-bit interface; verify wiring against the driver) |
+| LCD | P1.17–P1.23 (4-bit interface) |
 
 Make sure all modules share a common ground. Check the exact pinout of your MAX30102 breakout board and LCD wiring before powering the circuit.
 
