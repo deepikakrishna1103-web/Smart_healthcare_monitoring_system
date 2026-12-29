@@ -84,7 +84,6 @@ The exact filenames may differ in your Keil project. Update this list if you ren
 6. Connect the board and program it using your supported programming method.
 7. Open a serial terminal with the baud rate configured by the firmware (currently 9600 baud).
 
-Do not upload generated build output such as object files or compiled binaries unless you intentionally want to publish a release.
 
 ## Alert behaviour
 
